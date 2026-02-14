@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Government School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f9ff;
+color:#222;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+background:#0b4da2;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd43b;
+}
+
+/* HERO */
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1588072432836-e10032774350") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h2{
+font-size:48px;
+background:rgba(0,0,0,.5);
+padding:15px 25px;
+border-radius:10px;
+}
+
+#motto{
+margin-top:20px;
+font-size:24px;
+color:#1b12a0;
+height:50px;
+}
+
+/* SLIDER */
+.slider{
+width:90%;
+margin:60px auto;
+overflow:hidden;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.slides{
+display:flex;
+animation:slide 20s infinite;
+}
+
+.slides img{
+width:100%;
+}
+
+@keyframes slide{
+0%{transform:translateX(0)}
+25%{transform:translateX(0)}
+30%{transform:translateX(-100%)}
+55%{transform:translateX(-100%)}
+60%{transform:translateX(-200%)}
+85%{transform:translateX(-200%)}
+90%{transform:translateX(-300%)}
+100%{transform:translateX(-300%)}
+}
+
+/* SECTIONS */
+section{
+padding:60px 8%;
+text-align:center;
+}
+
+section h2{
+font-size:32px;
+margin-bottom:20px;
+color:#0b4da2;
+}
+
+/* CARDS */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.02);
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:12px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+}
+
+/* TEACHERS */
+.teacher{
+text-align:center;
+}
+
+.teacher img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+border:5px solid #0b4da2;
+}
+
+/* FOOTER */
+footer{
+background:#0b4da2;
+color:white;
+padding:30px;
+text-align:center;
+margin-top:50px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25d366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+}
+
+/* RESPONSIVE TEXT */
+@media(max-width:600px){
+.hero h2{
+font-size:30px;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<h1>🏫 Govt School</h1>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#mission">Mission</a></li>
+<li><a href="#facilities">Facilities</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#teachers">Teachers</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h2>Welcome To Our Government School</h2>
+<div id="motto"></div>
+</div>
+
+<!-- SLIDER -->
+<div class="slider">
+<div class="slides">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754">
+<img src="https://images.unsplash.com/photo-1584697964190-7383c4c3f35b">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b">
+</div>
+</div>
+
+<!-- MISSION -->
+<section id="mission">
+<h2>Mission & Vision</h2>
+<p>Our mission is to provide quality education for all children regardless of background, empowering them with knowledge, discipline, and values.</p>
+<br>
+<p>Our vision is to nurture confident, skilled, and responsible citizens who contribute to society and lead the nation towards progress.</p>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities">
+<h2>Facilities We Offer</h2>
+<div class="cards">
+<div class="card">🚌 School Bus</div>
+<div class="card">🏠 Hostel Facility</div>
+<div class="card">🎖 NCC Training</div>
+<div class="card">📚 Free Education</div>
+<div class="card">🍱 Midday Meals</div>
+<div class="card">🥚 Nutrition: Eggs & Chikkies</div>
+<div class="card">💻 Computer Lab</div>
+<div class="card">🥛 Milk & Banana</div>
+<div class="card">🏃 Sports Day</div>
+<div class="card">🧭 Educational Trips</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2>School Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+<img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0">
+</div>
+</section>
+
+<!-- TEACHERS -->
+<section id="teachers">
+<h2>Our Teachers</h2>
+<div class="cards">
+
+<div class="teacher">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h4>Mr. Kumar</h4>
+<p>Math Teacher</p>
+</div>
+
+<div class="teacher">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<h4>Mrs. Lakshmi</h4>
+<p>Science Teacher</p>
+</div>
+
+<div class="teacher">
+<img src="https://randomuser.me/api/portraits/men/75.jpg">
+<h4>Mr. Ramesh</h4>
+<p>English Teacher</p>
+</div>
+
+<div class="teacher">
+<img src="https://randomuser.me/api/portraits/women/68.jpg">
+<h4>Ms. Priya</h4>
+<p>Social Teacher</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<h3>Government School</h3>
+<p>Educating Future Leaders 🌟</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp" href="https://wa.me/919999999999" target="_blank">💬</a>
+
+<script>
+// MOTTO TYPING EFFECT
+const text="Knowledge • Discipline • Success";
+let i=0;
+
+function typing(){
+if(i<text.length){
+document.getElementById("motto").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,100);
+}
+}
+typing();
+</script>
+
+</body>
+</html>
